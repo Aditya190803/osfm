@@ -1,4 +1,8 @@
 # osfm
+
+> [!NOTE]
+> **This project is archived.** It got a final update in December 2026 and is no longer maintained. The code stays here, read-only, for reference.
+
 A program that's capable of installing programs automatically with support for WIndows And Linux
 
 
